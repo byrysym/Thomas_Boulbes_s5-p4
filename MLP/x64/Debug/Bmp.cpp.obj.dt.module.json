@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\Bmp.obj",
+            "outputs": [
+                "x64\\Debug\\Bmp.cpp.obj.dt.module.json",
+                "x64\\Debug\\Bmp.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

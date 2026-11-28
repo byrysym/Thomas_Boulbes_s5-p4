@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MLP/MLP.vcxproj" Id="6939bc99-42d0-4ac5-8b79-0040433fab3d" />
+</Solution>
